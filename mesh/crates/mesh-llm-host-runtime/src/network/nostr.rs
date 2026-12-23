@@ -17,6 +17,7 @@ pub use discovery::{MeshFilter, RelayHealth, discover, discover_with_health};
 pub use keys::{load_or_create_keys, rotate_keys};
 pub use model_packs::default_models_for_vram;
 pub(crate) use model_packs::small_node_default_model;
+pub(crate) use publish::collect_available_models;
 pub use publish::{
     PublishLoopConfig, PublishStateUpdate, Publisher, publish_loop, publish_watchdog,
 };
